@@ -43,5 +43,3 @@ npm run serve        # ทดสอบในเครื่อง (http://localh
 npm run deploy       # deploy ขึ้น Firebase Hosting
 ```
 
-## ข้อจำกัดที่ทราบ
-- การล็อกอินยังตรวจรหัสผ่านฝั่ง browser กับข้อมูลใน Firestore (ไม่ได้ใช้ Firebase Authentication แบบ email/password และยังไม่มีไฟล์ security rules ใน repo) — ควรย้ายไป Firebase Auth + rules ก่อนใช้งานจริง
