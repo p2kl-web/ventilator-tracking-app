@@ -1,0 +1,38 @@
+body{
+    background-color: #333;
+}
+.cont{
+    width: 90%;
+    height: max-content;
+    margin:  0 auto;
+    transform: translate(0%,4%);
+}
+.card{
+    display: grid;
+    grid-template-columns: 1fr 12fr;
+    width: 100%;
+    height: 10rem;
+    padding: 1rem;
+    background-color: rgb(234, 242, 249);
+    margin: 1rem 0;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.card:hover{
+    filter: brightness(70%);
+}
+.imgbox{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgbox svg{
+    width: 80%;
+    height: 80%;
+}
+h1{
+    align-self: center;
+    margin-left: 5rem;
+}

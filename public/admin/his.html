@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History</title>
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/his.css">
+    <style>.navbtn{position:fixed;top:12px;right:12px;z-index:5;}</style>
+</head>
+<body>
+    <button class="navbtn" title="Menu" onclick="document.querySelector('.popupnav').style.display = 'block';"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 6h16M4 12h16M4 18h16" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <div class="popupnav"></div>
+
+    <div class="cont">
+        <div class="header">
+            <input type="date" class="from" id="fromDate" style="
+            color: #ffffff; /* เปลี่ยนสีตัวอักษร */
+            background-color: #0d07b8; /* เปลี่ยนสีพื้นหลัง */
+            border: 2px solid #ccc; /* เปลี่ยนขอบ */
+            border-radius: 4px; /* มุมโค้ง */
+            padding: 10px; /* เพิ่มช่องว่างภายใน */
+            outline: none;
+            width: 200px; /* กำหนดความกว้าง */
+            box-sizing: border-box; /* รวมขอบและช่องว่างในความกว้าง */">
+            <svg width="256px" height="256px" viewBox="0 0 24.00 24.00" fill="none" xmlns="http://www.w3.org/2000/svg" transform="rotate(0)matrix(1, 0, 0, 1, 0, 0)" stroke="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.096"></g><g id="SVGRepo_iconCarrier"> <path d="M4 12H20M20 12L16 8M20 12L16 16" stroke="#ffffff" stroke-width="0.792" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+            <input type="date" class="to" id="toDate" style="color: #ffffff; /* เปลี่ยนสีตัวอักษร */
+            background-color: #0d07b8; /* เปลี่ยนสีพื้นหลัง */
+            border: 2px solid #ccc; /* เปลี่ยนขอบ */
+            border-radius: 4px; /* มุมโค้ง */
+            padding: 10px; /* เพิ่มช่องว่างภายใน */
+            outline: none;
+            width: 200px; /* กำหนดความกว้าง */
+            box-sizing: border-box; /* รวมขอบและช่องว่างในความกว้าง */">
+            
+        </div>
+        <table class="table scrollable">
+            <tr class="head">
+                <th class="divinner"><h1>Date</h1></th>
+                <th class="divinner"><h1>Time</h1></th>
+                <th class="divinner"><h1>Ward</h1></th>
+                <th class="divinner"><h1>Action</h1></th>
+                <th class="divinner" style="border: none;"><h1>Ventilator</h1></th>
+            </tr>
+        </table>
+    </div>
+    
+    <button class="btn" id ="Export">Export csv</button>
+
+    <script src="js/nav.js" type="module"></script>
+    <script src="js/his.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/addmac.css">
+
+    <title>addmac</title>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <div style="width: 55px;height: 55px;border-radius: 27.5px;background-color: #fff;">   
+                <img src="../img/logo.png" alt="Base64 Image">
+
+
+            </div>
+            <div>Ventilator App</div>
+        </div>
+        <button class="navbtn" onclick="document.querySelector('.popupnav').style.display = 'block';"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4 6H20M4 12H20M4 18H20" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></button>
+    </div>
+    <div class="uploadbox">
+        <input style="display: none;" type="file" id="file" accept=".xlsx,.xls,.csv">
+        <button class="btn" onclick="document.getElementById('file').click()"><h1>Upload Excel / CSV</h1></button>
+        <div class="filename">...</div>
+    </div>
+    <div class="cont scrollable">
+        <table>
+            <tr class="head">
+                <th style="border-top-left-radius: 10px;">#Row</th>
+                <th>#The equipment code</th>
+                <th>#Brand</th>
+                <th>#Model</th>
+                <th style="border-top-right-radius: 10px;">#Ward(If not available input -)</th>
+            </tr>
+        </table>
+    </div>
+
+    <button class="btn load" style="margin: 0 auto;"><h1>Load</h1></button>
+    <div style="height: 60px;"></div>
+
+    <div class="popupnav"></div>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="js/addmac.js" type="module"></script>
+    <script src="js/nav.js" type="module"></script>
+</body>
+</html>

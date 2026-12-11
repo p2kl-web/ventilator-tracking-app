@@ -1,0 +1,133 @@
+.srcbox{
+    display: flex;
+    width: 100%;
+    height: 3rem;
+    gap: 10px;
+    align-items: center;
+    border-radius: 48px;
+    padding: 5px;
+    
+    border: 1px solid rgba(58, 58, 58, 0.4);
+    background-color: white;
+}
+.srcbox input{
+    background: none;
+    border: none;
+    width: 90%;
+    height: 30px;
+    outline: none;
+    font-size: 16pt;
+
+}
+.btn{
+    width: 5rem;
+    background-color: rgb(6, 6, 157);
+    color: white;
+    border: none;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.btn:hover{
+    filter: brightness(70%);
+}
+.cont{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+}
+.maclay{
+    padding: 10px;
+    background-color: #333;
+}
+.kbox{
+    padding:10px ;
+    width: 100%;
+    height: 87vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(120px,1fr));
+    align-items: center;
+    justify-items: center;
+    overflow-y: auto;
+}
+.printbtn{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1.5rem;
+    background-color: rgb(6, 6, 157);
+    color: white;
+    cursor: pointer;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.printbtn:hover{
+    filter: brightness(70%);
+}
+.printbtn svg{
+    width: 60%;
+    height: 60%;
+}
+.btnbox{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.mac{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr 1fr;
+    width: 100px;
+    height: 150px;
+    cursor: pointer;
+}
+.mac svg{
+    width: 90%;
+    height: 90%;
+    justify-self: center;
+    align-self: center;
+}
+.mac div{
+    color: white;
+    justify-self: center;
+    align-self: center;
+}
+.mac:hover{
+    filter: brightness(70%);
+}
+.printerlay{
+    
+    background-color: rgb(216, 223, 253);
+}
+.show{
+    margin: 0 auto;
+    position: relative;
+    margin-bottom: 1rem;
+}
+.show button{
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1.5rem;
+    background-color: rgb(255, 0, 0);
+    color: white;
+    cursor: pointer;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.show button svg{
+    width: 60%;
+    height: 60%;
+}
+.show button:hover{
+    filter: brightness(70%);
+}

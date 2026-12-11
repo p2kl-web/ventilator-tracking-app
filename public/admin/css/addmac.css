@@ -1,0 +1,122 @@
+body{
+    background-color: #333;
+}
+.navbtn{
+    opacity: 1;
+    margin: 0;
+    background-color: #0943c1;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    top: 50%;
+    right: 1%;
+    transform: translate(0,-50%);
+}
+.header{
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    position: relative;
+    padding: 0 20px;
+    background-color: rgba(255, 255, 255, 0.119);
+}
+.logo{
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-right: 2%;
+}
+.logo div{
+    font-size: 20pt;
+    font-weight: 600;
+    color: #fff;
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    margin: 2.5px;
+    transform: translate(2.2%,0);
+}
+.cont{
+    width: 90%;
+    position: relative;
+    margin:2rem auto ;
+    max-height: 90vh;
+    background-color: #fff;
+    border-radius: 15px;
+    
+}
+table{
+    width: 100%;
+    height: max-content;
+    border-collapse: collapse;
+
+}
+tbody{
+    border-radius: 20px 20px 0 0;
+    padding: 0;
+    margin: 0;
+}
+.head{
+    width: 100%;
+    min-height: 60px;
+    height: max-content;
+    background-color: #022b83;
+    min-width: 1000px;
+    color: #fff;
+    font-size: 16pt;
+    position: sticky;
+    top: 0;
+}
+th{
+    padding: 10px;
+}
+td{
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+.e{
+    background-color: rgb(221, 221, 221);
+}.f{
+    background-color: rgb(197, 196, 196);
+}
+.btn{
+    background-color: #155fff;
+    color: white;
+    width: max-content;
+    min-width: 6rem;
+    height: max-content;
+    margin: 2px;
+    font-size: 8pt;
+    font-weight: 600;
+    border: none;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+.uploadbox{
+    margin: 0 auto;
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.filename{
+    margin-top: 0.5rem;
+    color: #ddd;
+    font-size: 18pt;
+    text-align: center;
+}
+button{
+    cursor: pointer;
+}
+button:hover{
+    filter: brightness(70%);
+}

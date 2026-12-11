@@ -1,0 +1,296 @@
+body{
+    background-color: #333;
+}
+body::-webkit-scrollbar{
+    width: 5px;
+    height: 6px;
+    border-radius: 5px;
+    touch-action: pan-x pan-y pinch-zoom;
+}
+
+.cont{
+    width: 80%;
+    height: max-content;
+    margin: 2rem auto;
+}
+
+.card{
+    display: grid;
+    grid-template-columns: 1fr 12fr;
+    width: 100%;
+    height: 10rem;
+    padding: 1rem;
+    background-color: rgb(234, 242, 249);
+    margin: 1rem 0;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.card:hover{
+    filter: brightness(70%);
+}
+.imgbox{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgbox svg{
+    width: 80%;
+    height: 80%;
+}
+
+h1{
+    align-self: end;
+    margin-left: 5rem;
+}
+.namebox{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    
+}
+.add{
+    background-color: #0943c1;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4rem;
+    cursor: pointer;
+}
+.add:hover{
+    filter: brightness(70%);
+}
+.add h1{
+    margin: 0;
+}
+.navbtn{
+    opacity: 1;
+    margin: 0;
+    background-color: #0943c1;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    top: 50%;
+    right: 1%;
+    transform: translate(0,-50%);
+}
+.header{
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    padding: 0 20px;
+    background-color: rgb(134, 134, 134);
+}
+
+.logo{
+    height: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-right: 2%;
+}
+.logo div{
+    font-size: 20pt;
+    font-weight: 600;
+    color: #fff;
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    margin: 2.5px;
+    transform: translate(2.2%,0);
+}
+.srcbox{
+    display: flex;
+    width: 75vw;
+    height: 80%;
+    gap: 10px;
+    align-items: center;
+    border-radius: 48px;
+    padding: 5px;
+    
+    border: 1px solid rgba(58, 58, 58, 0.4);
+    background-color: white;
+}
+.srcbox input{
+    background: none;
+    border: none;
+    width: 90%;
+    height: 30px;
+    outline: none;
+    font-size: 16pt;
+
+}
+.popup{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.678);
+    backdrop-filter: blur(5px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popcont{
+    height: max-content;
+    width: max-content;
+}
+.popinner{
+    background-color: white;
+    width: 60vh;
+    padding: 10px;
+    height: max-content;
+    border-radius: 10px;
+}
+.inp{
+    width: 90%;
+    height: 3rem;
+    margin: 2rem auto;
+    padding: 5px 10px;
+    background-color: #e5e7fa;
+    border-radius: 5px;
+    font-size: 20pt;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    outline: none;
+}
+.inp:focus{
+    border: 1px solid #333;
+}
+.sub{
+    width: 100%;
+    cursor: pointer;
+    color: white;
+    background-color: #022b83;
+    font-size: 18pt;
+    font-weight: 550;
+    height: 4rem;
+    border: none;
+    border-radius: 10px;
+    padding: 3px;
+}
+.sub:hover{
+    filter: brightness(70%);
+}
+.dropdownbox{
+    height: 40px;
+    font-size: 16pt;
+    margin: 0 auto 20px auto;
+    font-weight: 450;
+    position: relative;
+}
+.dropshow{
+    width: 100%;
+    height: 100%;
+    padding: 5px 10px;
+    background-color: #e5e7fa;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.dropdownbox:hover .droplistbox{
+    opacity: 1;
+    visibility: visible;
+}
+.dropdownbox:hover svg{
+    transform: rotate(180deg);
+}
+.dropdownbox svg{
+    transform: rotate(0);
+
+    transition: transform 0.2 linear;
+}
+.droplistbox{
+    position: absolute;
+    width: 100%;
+    top: 110%;
+    background-color: #e5e7fa;
+    height: max-content;
+    max-height: 300px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s linear,visibility 0.2s linear;
+    border-radius: 5px;
+}
+.droplist{
+    padding: 5px 10px;
+    font-size: 14pt;
+    cursor: pointer;
+    border: none;
+    background: none;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.droplist:hover{
+    color: wheat;
+}
+
+.droplist:focus .droplistbox{
+    visibility: hidden;
+}
+.del{
+    width: 100%;
+    cursor: pointer;
+    color: white;
+    background-color: #83020f;
+    height: 4rem;
+    font-size: 18pt;
+    font-weight: 550;
+    border: none;
+    border-radius: 10px;
+    padding: 3px;
+}
+.nameinp{
+    position: relative;
+}
+.nameinp::before{
+    content: 'Username :';
+    position: absolute;
+    top: -20px;
+    left: 5%;
+    font-size: 14pt; 
+    color: #333; 
+}
+
+.passinp{
+    position: relative;
+}
+.passinp::before{
+    content: 'Password :';
+    position: absolute;
+    top: -20px;
+    left: 5%;
+    font-size: 14pt; 
+    color: #333; 
+}
+
+.wardinp{
+    position: relative;
+}
+.wardinp::before{
+    content: 'Ward :';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    font-size: 14pt; 
+    color: #333; 
+}
+.cardbox{
+    max-height: 65vh;
+}

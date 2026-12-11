@@ -1,0 +1,13 @@
+{
+  "name": "ventilator-app",
+  "version": "1.1.0",
+  "description": "Ventilator tracking web app (Firebase Hosting + Cloud Firestore + Realtime Database)",
+  "private": true,
+  "scripts": {
+    "serve": "firebase emulators:start --only hosting",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}

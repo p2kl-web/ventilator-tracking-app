@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", "IBM Plex Sans Thai Looped",sans-serif;
+}
+body{
+    position: relative;
+    width: 100vw;
+    height: 100Vh;
+    overflow-x: hidden;
+    background-image: url(../img/pexels-shvetsa-4483327.jpg);
+    background-size: cover;
+    backdrop-filter: blur(20px) brightness(60%);
+}
+.Hbox{
+    display: flex;
+    width: max-content;
+    height: max-content;
+}
+.Vbox{
+    display: flex;
+    width: max-content;
+    height: max-content;
+    flex-direction: column;
+}
+.navbar {
+    height: 70px;
+    display: flex;
+    background-color:rgb(223, 240, 249);
+    color: rgb(20, 48, 158);
+}
+.contnav{
+    display: flex;
+    margin: 0 auto;
+    width: 80%;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo {
+    width: max-content;
+    height: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar .lgh {
+    width: 53px;
+    height: 50px;
+    object-fit: cover;
+}
+.navbar .label{
+    font-size: 16pt;
+    font-weight: 600;
+    color: #073a70;
+    margin-left: 5px;
+}
+.contnav ul {
+    width: max-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.contnav ul li {
+    margin: 0 1rem;
+}
+.contnav ul li a {
+    font-size: 13pt;
+    font-weight: 600;
+    color:rgb(20, 48, 158);
+    text-decoration: none;   
+}
