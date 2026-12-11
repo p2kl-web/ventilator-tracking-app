@@ -3,7 +3,7 @@
 ระบบติดตามเครื่องช่วยหายใจ (Ventilator) ระหว่างศูนย์เครื่องมือแพทย์และวอร์ดต่าง ๆ
 เอกสารประกอบ: `readme/ระบบการทำงาน.txt`, `readme/VentilatorApp Info.pdf`, `readme/Poster Ventilator App SIIF (A4).pdf`
 
-## เครื่องมือที่ใช้ (ตรงกับโปสเตอร์)
+## เครื่องมือที่ใช้ 
 - HTML / CSS / JavaScript (ES modules) — ไม่มีเซิร์ฟเวอร์ของตัวเอง
 - **Firebase Hosting** — โฮสต์หน้าเว็บในโฟลเดอร์ `public/`
 - **Cloud Firestore** — ผู้ใช้, ผู้ดูแล, วอร์ด, เตียง, ยี่ห้อ/รุ่น, ประวัติ (`his`)
@@ -11,7 +11,6 @@
 - ไลบรารีจาก CDN: Firebase JS SDK 9.23, JsBarcode (พิมพ์บาร์โค้ด), SheetJS (นำเข้า Excel)
 - Visual Studio Code
 
-> เวอร์ชันก่อนหน้ามี `app.js` (Express) และ `database/fire.js` ที่ไม่มีหน้าไหนเรียกใช้ จึงถูกลบออกเพื่อให้ตรงกับเอกสาร
 
 ## โครงสร้าง
 ```
